@@ -1,0 +1,27 @@
+*
+!.gitignore
+!dub.sdl
+!dub.json
+!dub.selections.json
+!LICENSE
+!README.adoc
+!CHANGELOG.adoc
+!FEATURES.adoc
+!AGENTS.md
+!source/
+!source/**
+!test/
+!test/**
+!docs/
+!docs/**
+!.github/
+!.github/**
+
+# Local config and build artifacts stay ignored
+linx-develop.sdl
+*.exe
+*.pdb
+*.obj
+*.o
+*.lst
+__dub/

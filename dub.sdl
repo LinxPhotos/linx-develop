@@ -1,0 +1,25 @@
+name "linx-develop"
+description "Non-blocking RAW photo developer - Capture One-class library and develop workflow"
+authors "LinxPhotos"
+copyright "Copyright (c) 2026, LinxPhotos"
+license "MIT"
+version "0.0.1"
+
+dependency "avalonia-d" version="0.1.0"
+dependency "tgc" version="~>0.2.0"
+
+configuration "application" {
+    targetType "executable"
+    targetName "linx-develop"
+    sourcePaths "source"
+    mainClass "linx.develop.app.Program"
+    importPaths "source"
+    versions "Tgc_default"
+}
+
+configuration "unittest" {
+    targetType "library"
+    sourcePaths "source/linx/develop/core" "test"
+    importPaths "source"
+    excludedSourceFiles "source/linx/develop/app/Program.d"
+}

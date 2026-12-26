@@ -1,0 +1,16 @@
+﻿= changelog
+
+== 2026-12-26 — Startup reports a missing Avalonia host
+
+* A missing Avalonia host now prints the load error and the host build command, then exits. The previous build threw during startup and, when launched without a console, looked like it did nothing.
+
+== 2026-12-25 — Hive root example uses CODE_ROOT
+
+* README host-build example uses `$env:CODE_ROOT`.
+
+== 2026-08-22 — Project skeleton and non-blocking queue
+
+* Initial `linx-develop` repo under LinxPhotos.
+* Core modules: catalog, adjustment IR, per-item undo, processing queue, develop session.
+* Avalonia demo window with batch and quick-edit enqueue.
+* Feature sheet: link:FEATURES.adoc[FEATURES.adoc].

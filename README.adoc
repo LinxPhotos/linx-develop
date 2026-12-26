@@ -1,0 +1,29 @@
+﻿= linx-develop
+
+Non-blocking RAW photo developer — Capture One-class library and develop workflow, rebuilt for queue-first batch edits and per-image undo.
+
+Part of link:https://github.com/LinxPhotos[LinxPhotos]. UI stack: D + link:https://github.com/dlang-supplemental/avalonia-d[avalonia-d] (Avalonia 12 + ShadUI).
+
+== Run
+
+[source,powershell]
+----
+dub run
+dub test
+----
+
+Build the avalonia-d native host first if the window does not appear:
+
+[source,powershell]
+----
+pwsh $env:CODE_ROOT/github.com/dlang-supplemental/avalonia-d/tools/build-host.ps1
+----
+
+== Docs
+
+* Feature parity tracker: link:FEATURES.adoc[FEATURES.adoc]
+* Changelog: link:CHANGELOG.adoc[CHANGELOG.adoc]
+
+== License
+
+MIT — see link:LICENSE[LICENSE].
